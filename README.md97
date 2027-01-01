@@ -1,0 +1,6 @@
+# MongoDB Indexing Guide
+
+## Example
+```js
+db.users.createIndex({ email: 1 }, { unique: true });
+db.users.find({ email: 'a@b.com' }).explain('executionStats');
